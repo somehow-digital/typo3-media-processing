@@ -258,6 +258,20 @@ class MediaProcessorTest extends UnitTestCase
 				'crop' => new Area(0, 0, 800, 600),
 			]);
 
+		$sourceFileStub = $this->createStub(File::class);
+
+		$sourceFileStub
+			->method('getProperty')
+			->willReturnMap([
+				['width', 800],
+				['height', 600],
+			]);
+
+		// TYPO3 14.3.13+ reads the image dimensions from the source file.
+		$taskMock
+			->method('getSourceFile')
+			->willReturn($sourceFileStub);
+
 		$builderMock = $this->createMock(BuilderInterface::class);
 
 		$builderMock->expects($this->once())
