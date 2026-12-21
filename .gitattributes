@@ -3,3 +3,4 @@
 /phpstan.neon export-ignore
 /rector.php export-ignore
 /composer-dependency-analyser.php export-ignore
+/composer.lock export-ignore
