@@ -1,0 +1,27 @@
+name: TITLE
+
+on:
+  merge_group:
+  pull_request:
+    types: [opened, reopened, edited, synchronize]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions: {}
+
+jobs:
+  title:
+    name: lint title
+    runs-on: ubuntu-latest
+
+    steps:
+      # Installed here, as the repository has no Node packages of its own.
+      - name: Install commitlint
+        run: npm install --no-save --no-audit --no-fund --ignore-scripts @commitlint/cli@21.3.0 @somehow-digital/commitlint-config@1.3.0
+
+      - name: Lint title
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title || github.event.merge_group.head_commit.message }}
+        run: printf '%s\n' "$PR_TITLE" | npx --no-install commitlint --extends @somehow-digital/commitlint-config/conventional
