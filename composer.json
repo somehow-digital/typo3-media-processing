@@ -44,6 +44,9 @@
 	},
 	"config": {
 		"optimize-autoloader": true,
+		"platform": {
+			"php": "8.2.37"
+		},
 		"sort-packages": true,
 		"allow-plugins": {
 			"typo3/cms-composer-installers": true,
