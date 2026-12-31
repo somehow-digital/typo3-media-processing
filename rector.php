@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 use Rector\Config\RectorConfig;
 use Rector\ValueObject\PhpVersion;
+use Ssch\TYPO3Rector\Notifications\Christmas2026;
 use Ssch\TYPO3Rector\Set\Typo3LevelSetList;
 
 return RectorConfig::configure()
@@ -22,6 +23,7 @@ return RectorConfig::configure()
 		typeDeclarations: true,
 		earlyReturn: true,
 	)
+	->withSkip([Christmas2026::class])
 	->withSets([Typo3LevelSetList::UP_TO_TYPO3_12])
 	->withImportNames(removeUnusedImports: true)
 	->withParallel();
