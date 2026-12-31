@@ -21,7 +21,6 @@ return RectorConfig::configure()
 		deadCode: true,
 		codeQuality: true,
 		typeDeclarations: true,
-		earlyReturn: true,
 	)
 	->withSkip([Christmas2026::class])
 	->withSets([Typo3LevelSetList::UP_TO_TYPO3_12])
