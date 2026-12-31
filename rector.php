@@ -20,7 +20,6 @@ return RectorConfig::configure()
 		deadCode: true,
 		codeQuality: true,
 		typeDeclarations: true,
-		earlyReturn: true,
 	)
 	->withSets([Typo3LevelSetList::UP_TO_TYPO3_12])
 	->withImportNames(removeUnusedImports: true)
