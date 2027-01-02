@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "bca295a1d30ccd71440203d315399e13",
+    "content-hash": "f688dc4ee8ed11683739e3d69882afd3",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -10310,20 +10310,20 @@
         },
         {
             "name": "symplify/easy-coding-standard",
-            "version": "13.3.27",
+            "version": "13.4.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ecsphp/ecs.git",
-                "reference": "1376e3fec2ffa10083f586b2dd21ccc94c31d61a"
+                "reference": "74407288bc0934d10e17cd4a6c80fe7f414e6c34"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ecsphp/ecs/zipball/1376e3fec2ffa10083f586b2dd21ccc94c31d61a",
-                "reference": "1376e3fec2ffa10083f586b2dd21ccc94c31d61a",
+                "url": "https://api.github.com/repos/ecsphp/ecs/zipball/74407288bc0934d10e17cd4a6c80fe7f414e6c34",
+                "reference": "74407288bc0934d10e17cd4a6c80fe7f414e6c34",
                 "shasum": ""
             },
             "require": {
-                "php": ">=7.2"
+                "php": ">=8.0"
             },
             "conflict": {
                 "friendsofphp/php-cs-fixer": "<3.95.20",
@@ -10352,9 +10352,10 @@
             ],
             "support": {
                 "issues": "https://github.com/ecsphp/ecs/issues",
-                "source": "https://github.com/ecsphp/ecs/tree/13.3.27"
+                "source": "https://github.com/ecsphp/ecs/tree/13.4.3"
             },
-            "time": "2026-12-18T13:22:17+00:00"
+            "time": "2027-01-01T11:17:28+00:00",
+            "published-time": "2027-01-01T11:17:35+00:00"
         },
         {
             "name": "theseer/tokenizer",
@@ -10898,5 +10899,5 @@
     "platform-overrides": {
         "php": "8.2.37"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
